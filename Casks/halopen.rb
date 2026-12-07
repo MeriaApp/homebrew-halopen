@@ -1,6 +1,6 @@
 cask "halopen" do
-  version "1.8.54,214"
-  sha256 "20926a09e2182ef1db423e398d5a143155605a8bc1201511be0b4ed59eace042"
+  version "1.8.55,215"
+  sha256 "80d2b8f54ba9684f88ef26e86cf96477c3258c008dae41d90d71c80426fa81b7"
 
   url "https://halopen.com/releases/Halopen-#{version.csv.first}.dmg"
   name "Halopen"
